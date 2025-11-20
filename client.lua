@@ -1,0 +1,5 @@
+AddEventHandler("playerSpawned", function()
+    print("[SK8] - Loadin Screen ON pièuskove ")
+    ShutdownLoadingScreen()
+    ShutdownLoadingScreenNui()
+end)

@@ -1,0 +1,404 @@
+/*=================================================================*\
+/* By: 			|	Nevera Development  							|
+/* FiveM: 		|	https://forum.cfx.re/u/neveradevelopment		|
+/* Discord: 	|	https://discord.gg/NeveraDev/tw28AqrgWU  		|
+/*=================================================================*/
+/* If you have any problems you can contact us via discord. <3     */
+
+@import 'https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap';
+*{margin:0;padding:0;border:0;outline:0;text-decoration:none;line-height:inherit;vertical-align:inherit;}h1,h2,h3,h4,h5,h6{font-weight:normal;}ul{list-style:none;}
+*{font-family: 'Mulish', sans-serif;}
+
+body {
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+.background-div {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.center {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  width: 6.5vw;
+  height: auto;
+  filter: drop-shadow(0 0 15px rgba(0, 163, 255, 0.7));
+}
+
+img.logo {
+  width: 13vw;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1vw;
+}
+
+.social-top-right {
+  position: absolute;
+  top: 2vw;
+  right: 3vw;
+}
+
+.social li a {
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.5vw;
+  height: 2.5vw;
+  color: #fff;
+  font-size: 1.1vw;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.social li a:after {}
+
+.social li a span {
+  display: none;
+}
+
+.social li a:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  transform: scale(1.1);
+}
+
+.social li a:hover,
+.social li a.act { /* Assuming there might be an 'act' class or similar for social buttons */
+  background-color: rgba(var(--main), 1);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.center h1 strong {
+  font-weight: 900;
+  text-shadow: 0px 0px 2vw rgba(var(--main), 0.5);
+  color: rgba(var(--main), 1);
+  /*font-family: 'snow', sans-serif;*/
+  /*font-weight: 100;*/
+}
+
+.center h1 {
+  letter-spacing: 0.25vw;
+  font-size: 5vw;
+  font-weight: 900;
+  font-style: italic;
+  color: #fff;
+  text-shadow: 0px 0px 2vw #ffffff50;
+  /*font-family: 'snow', sans-serif;*/
+  /*font-weight: 100;*/
+}
+
+.center p {
+  color: #fff;
+  font-weight: 800;
+  font-size: 2vw;
+  /*text-transform: uppercase;*/
+  font-style: italic;
+  letter-spacing: 0.2vw;
+  margin-top: -1vw;
+  text-shadow: 0px 0px 2vw #ffffff50;
+}
+
+.center p b {
+  font-weight: 900;
+  text-shadow: 0px 0px 2vw rgba(var(--main), 0.5);
+  color: rgba(var(--main), 1);
+}
+
+.center span {
+  width: 28vw;
+  color: #fff;
+  text-align: center;
+  margin-top: 0.5vw;
+  font-size: 0.75vw;
+  color: #dbdbdb;
+}
+
+.loading-bar {
+  position: fixed;
+  bottom: 0vw;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-bar p {
+  font-size: 1vw;
+  color: #fff;
+  margin-bottom: 0.6vw;
+
+  font-size: 0.75vw;
+  color: #dbdbdb;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.loading-bar .bar {
+  margin-bottom: 0.4vw;
+  width: 30vw;
+  height: 0.3vw;
+  border-radius: 100vw;
+  background-color: #353535a6;
+}
+
+.loading-bar .bar .line {
+  height: 100%;
+  width: 0%;
+  border-radius: 100vw;
+  background-color: rgba(var(--main), 1);
+  box-shadow: 0px 0px 2vw rgba(var(--main), 0.631);
+  transition: 1s;
+}
+
+.staff-team-middle-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 3vw;
+  background-color: rgba(0, 0, 0, 0.2); /* Lighter background */
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Lighter border */
+  backdrop-filter: blur(8px);
+  padding: 0.6vw 1vw;
+  border-radius: 0.5vw;
+  width: 16vw; /* Reduced width */
+  color: #fff;
+}
+
+.staff-team-middle-right h3 {
+  font-size: 1vw; /* Reduced font size */
+  margin-bottom: 0.6vw;
+  text-align: center;
+  font-weight: 600;
+}
+
+.staff-team-middle-right .list.staff_team {
+  display: flex;
+  flex-direction: column;
+  gap: 0; /* Remove gap, use borders instead */
+  max-height: 14vw;
+  overflow-y: auto;
+}
+
+/* Redesigning each staff entry */
+.staff {
+  background-color: transparent; /* No background for individual entries */
+  border-radius: 0;
+  padding: 0.6vw 0.3vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05); /* Separator */
+}
+.staff:last-child {
+    border-bottom: none;
+}
+
+.staff .info {
+  display: flex;
+  align-items: center;
+  gap: 0.6vw;
+}
+
+.staff .info img.pfp {
+  width: 1.8vw; /* Smaller avatar */
+  height: 1.8vw;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none; /* remove border */
+}
+
+.staff .info p {
+  font-size: 0.75vw;
+  font-weight: 500;
+  color: #eee;
+  margin: 0;
+}
+
+.staff .status {
+  font-size: 0.65vw;
+  font-weight: 600;
+  color: rgba(var(--main), 0.8);
+  margin: 0;
+}
+
+.staff:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+iframe,
+video {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+.mini-buttons {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  margin: 1vw;
+  color: #fff;
+  display: flex;
+  gap: 0.5vw;
+  display: flex;
+  align-items: center;
+}
+
+.mini-buttons button {
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.5vw;
+  height: 2.5vw;
+  color: #fff;
+  font-size: 1.1vw;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.mini-buttons button:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  transform: scale(1.1);
+}
+
+.mini-buttons button.act {
+  background-color: rgba(var(--main), 1);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.volume-slider {
+  -webkit-appearance: none;
+  width: 10vw;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  outline: none;
+}
+
+.volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 1.2vw;
+  height: 1.2vw;
+  background: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+    background: rgba(var(--main), 1);
+}
+
+.volume-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.inpt {
+  display: flex;
+  align-items: center;
+}
+
+.inpt span {
+  margin-left: 0.5vw;
+  font-size: 0.6vw;
+  opacity: 0.4;
+  font-weight: 200;
+}
+
+#particles-js {
+  background-color: transparent;
+  user-select: none;
+  pointer-events: none;
+  z-index: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0;
+}
+
+.winter {
+  width: 100vw;
+  height: 100vh;
+  background: #00ff3c08;
+  position: absolute;
+  display: none;
+  top: 0;
+}
+
+.song-name-top-left {
+  position: absolute;
+  top: 2vw;
+  left: 3vw;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  padding: 0.8vw 1.2vw;
+  border-radius: 0.5vw;
+  display: flex;
+  align-items: center;
+  gap: 0.8vw;
+  color: #fff;
+  font-size: 1.2vw;
+}
+
+.song-name {
+	display: flex;
+	flex-direction: column;
+	color: #fff;
+	text-shadow: 0 0 5px black;
+}
+
+.song-name p {
+	font-size: 0.7vw;
+	opacity: 0.8;
+  margin: 0;
+}
+
+.song-name span {
+	font-size: 0.9vw;
+	font-weight: bold;
+	color: rgba(var(--main), 1);
+}
